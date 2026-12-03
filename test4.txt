@@ -1,0 +1,26 @@
+Describe any three Apps u have created in class
+(what is app and what i learned there)
+min 25 words(no long sentence)
+answers should include why(utilization)
+Routing
+Global State Management
+Notification
+Pagination
+API
+Subabase
+Authentication system
+
+Answers
+
+1. Student Management App
+In the Student Management App, I learned how to use Supabase for database operations such 
+as adding, updating, deleting, and displaying student records. I also learned authentication 
+systems like sign-up and login, along with global state management.
+
+2. Notes App
+Notes App is used to create, edit, delete, and save notes. I learned Supabase, authentication, 
+CRUD operations, and routing. Supabase stores data, while authentication provides secure user login.
+
+3. Movie App
+Movie App is used to search and explore movies with their details and ratings. I learned API integration, 
+pagination, and global state management. APIs fetch movie data, while pagination displays results in smaller sections.
