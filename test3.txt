@@ -1,0 +1,14 @@
+2 most important topics:
+Min 25 Max 50 words
+Summary/Caption/Key-Words Min 2 max 5 words
+What u can create: layout,component,UI,SPA,a System
+System requires routing,global state management,
+consuming API 
+
+Answer:
+
+1. Routing: Enables navigation between different pages of a React application without reloading the entire website.
+2. Global State Management: Manages and shares data across multiple components using Context API, Redux Toolkit, or Zustand.
+
+Keywords: 
+React, Routing, API, SPA, State Management
